@@ -1,0 +1,11 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "description": "NodeJS module to merge discontinuous time ranges using a threshold.",
+  "main": "my-module.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "Dheeraj Mukhiya",
+  "license": "ISC"
+}
